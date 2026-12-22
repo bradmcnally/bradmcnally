@@ -8,7 +8,7 @@ I’m a designer who enjoys making small tools, games, and experiments.
 
 A tiny handheld pixel-art sketchbook for the M5Stack Cardputer.
 
-<img src="https://raw.githubusercontent.com/bradmcnally/bitmap16dx/main/img/zoom.png" alt="BitMap16 DX drawing" width="480">
+<img src="https://github.com/bradmcnally/bitmap16dx/blob/main/docs/images/zoom.png" alt="BitMap16 DX drawing" width="480">
 
 ### [beepBot DX](https://github.com/bradmcnally/beepbotdx)
 
